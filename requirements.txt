@@ -1,0 +1,13 @@
+google-genai
+langgraph
+fastapi
+uvicorn[standard]
+streamlit
+pandas
+openpyxl
+pypdf
+python-docx
+python-dotenv
+pydantic
+pytest
+httpx
